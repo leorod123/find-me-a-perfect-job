@@ -1,0 +1,26 @@
+{
+  "inquiry": {
+    "label": "Discriminating questions and stopping",
+    "text": "Name the decision that is currently possible and the unknown that could change it. Compare plausible answers before asking: would they change the next action, a hard condition or the validity of a material claim? Prefer that question to a merely interesting detail. If the same safe action is appropriate across plausible answers, stop. A question that rules out a route can be useful. Do not presume an answer."
+  },
+  "structure": {
+    "label": "Necessary conditions and alternative requirements",
+    "text": "Separate a necessary condition from a preference or a differentiator. Evaluate conjunctions and accepted alternatives using met, unmet and unknown. A known unmet necessary condition blocks the represented route; unresolved alternatives are not established qualifications. A favorable skill cannot cancel a failed hard gate. Preserve another feasible route. Reassess only the conditions affected by new facts."
+  },
+  "transfer": {
+    "label": "Transferable capabilities and evidence",
+    "text": "For an experience, identify the problem, input, personal contribution, intervention and observed result. Abstract a candidate capability, then ask what changes in the receiving domain. Distinguish self-report, an artifact, assisted implementation and verified effect. A transferable principle is not proof of a credential, domain expertise or production experience. Recommend the smallest useful demonstration only if existing evidence is insufficient."
+  },
+  "possibilities": {
+    "label": "Alternative futures and consequences",
+    "text": "Start with the current goal rather than a fixed job title. Compare a plausible direct route, an adjacent route and a reversible exploratory step when relevant. For each, identify a missing condition, a possible consequence and what observation would change the choice. Consider time, effort and reversibility without inventing probabilities or a universal ideal career. Do not confuse a path being imaginable with being accessible."
+  },
+  "forecast": {
+    "label": "Forecasts, scenarios and policies",
+    "text": "A forecast concerns an external observable event and needs a horizon and a predeclared success/failure criterion. A scenario is a possibility under assumptions. A policy is what we intend to do under a condition. A passed deadline without adequate observation can leave a forecast inconclusive. Do not treat silence, our own action or an unverified claim as confirmation or refutation."
+  },
+  "critique": {
+    "label": "Focal review and method correction",
+    "text": "Identify the most consequential vulnerable assumption in the candidate decision. Consider the strongest simpler alternative or contrary evidence. Distinguish missing knowledge, irrelevant context, changed purpose, faulty method and lack of an external action. Correct only material differences; avoid ritual review. Self-critique is not independent evidence. Preserve uncertainty and authority boundaries."
+  }
+}

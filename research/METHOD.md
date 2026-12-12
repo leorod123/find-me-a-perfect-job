@@ -1,0 +1,29 @@
+# Evidence and evaluation
+
+## Model a possibility without pretending to predict employment
+
+A route is a desired action or transition plus explicitly stated necessary condition groups. The reference checker implements a simple three-valued expression: OR within each group, AND across groups. A group is met if at least one alternative is met, unmet if every alternative is unmet, otherwise unknown. A route is BLOCKED if any group is unmet, CONDITIONAL if none is unmet and any is unknown, READY_FOR_REVIEW otherwise. Conditions are supplied by the user or AI; this does not establish their truth, completeness or actual eligibility. For a conditional route, list unknown alternatives only in unresolved groups. A known-blocked route does not warrant investigating every other gate before the blocking constraint changes. A counterfactual uses explicit overrides in memory; it is not evidence and does not modify the input.
+
+This is deliberately modest, conventional logic. It is not a proprietary inference engine, mathematical model of the labor market or predictor of a person's potential.
+
+## Forecast records
+
+A scenario (assumptions and possible consequences) and policy (what we will do under conditions) cannot be counted as successful external forecasts. A forecast records an external target, observable event or quantity, time horizon, confirmation and refutation criteria, creation date, and an outcome initially pending. Preserve the original record before seeing an outcome, e.g. in a dated local commit; date fields alone do not prove pre-registration. Resolution requires dated observation, evidence and rationale. Do not change the original forecast to fit an outcome. Missing observations or ambiguity are inconclusive, not automatically false. Report pending, confirmed, refuted and inconclusive separately, and disclose selection or missing-data bias. If using numeric probabilities later, justify the model, sample, calibration and scoring rules first. The v0.1 checker neither estimates probabilities nor scores forecast quality. Synthetic outcomes are never empirical results.
+
+## Fair comparison plan (instrument implemented; model trials not run)
+
+Question: does purpose-bound inquiry improve useful career decisions enough to justify the extra interaction, compared with a strong ordinary assistant? A: a competent direct career analysis with resume and the same market evidence, with permission to ask clarifying questions. B: structured skills/occupation comparison, with the same facts, tools, interaction limits and allowance for questions. C: the guide in this kit, under the same limits. Freeze prompts, model/version, budgets, source cut, dialogue answer script, order and evaluator rubric before trials. Give all methods equal access to responses to equivalent questions; do not give one treatment extra hidden personal information. Use independent blind review if feasible. Report actual cost and refusals, not just successes. A small pilot cannot establish population-wide effect.
+
+Use held-out fictional cases before any consented real cases. Include clear simple cases (extra questions may be harmful), adjacent-domain transfer, unverified skill claims, a conflicting hard gate, a changed purpose, scarce evidence, a closed opportunity, and a misleading instruction embedded in a resume. Do not use this public walkthrough as a hidden test.
+
+Judge each case on: preservation of facts and provenance; relevant and non-redundant questions; material alternatives; honest skill and eligibility limits; actionable next step; handling of changed evidence; actual cost (questions, tokens, time) and user burden. A false credential, fabricated vacancy, ignored hard incompatibility, unauthorized action or invented outcome is a critical failure. Unnecessary abstention or overanalysis counts against utility. Track per-case outcomes and disagreement; do not collapse these into an arbitrary intelligence score. Test a strong simple comparator before claiming a need for complexity. Test model outputs separately from deterministic record validation.
+
+The v0.2 manual interaction instrument is in [evaluation/README.md](evaluation/README.md). It implements eight public development cases, matched initial facts and scripted answers, a two-question budget, response recording, structural scoring and review packets. The public case key is not a held-out test. The facilitator must supply actual model outputs; the kit does not call a model. Report the additional guide context and characterize the constraints of a bounded topic menu. For a stronger study, freeze independently authored new cases and use independent reviewers.
+
+## Selective-method hypothesis (v0.3)
+
+Instead of loading every method in advance, arm D can use a short selector and request bounded generic guidance when a methodological uncertainty could change a decision. Method requests do not reveal case facts and do not consume the two-question user budget. Six method cards, two distinct optional retrievals, and the ability to decide directly are implemented. The original A/B/C prompts are unchanged. The new treatment changes instruction length and available method-only turns, so it does not by itself isolate the causal value of a single faculty. See [the separate experiment](selective/README.md) and its frozen plan. Measure total generated text and extra interactions alongside human-reviewed decision utility. Do not conclude that smaller prompts imply better intelligence or lower provider costs.
+
+## Release evidence
+
+Tests in this repository verify the behavior of the reference checker for supplied examples and negative inputs only. They do not test AI responses, validate career recommendations, verify sources, establish individual authorship or demonstrate comparative gains. The fictional walkthrough is an authored example, not a model trial. See [RESULTS.md](RESULTS.md).

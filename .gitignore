@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+private/
+*.local.json
+# Local model trial and reviewer material
+runs/
+prompt.txt
+response.json
+report.json
+review-*.json

@@ -1,0 +1,382 @@
+{
+  "mode": "fixture",
+  "note": "Responses and retrieval choices are authored. Input counts are generated text characters, not tokens, billed context, latency or model quality. The bound covers generated payloads under legal budgets only, excluding model output, provider wrappers and history reprocessing.",
+  "suite_digest": "fc5edc4c0e4027d5dfc01527c1d2a7d835bda27883c0f8928f67f6e11c5d16bf",
+  "parent_suite_digest": "06688f16f75193eec8ae8d4ee83da79168f6b5eb93a7973be419c293a72cb6f8",
+  "initial_characters": {
+    "A": 30252,
+    "B": 30524,
+    "C": 111860,
+    "D": 39708
+  },
+  "payload_bounds": [
+    {
+      "case": "C01",
+      "C_initial": 13701,
+      "D_initial": 4682,
+      "D_max_generated_input": 6660,
+      "enumerated_full_budget_schedules": 360
+    },
+    {
+      "case": "C02",
+      "C_initial": 13926,
+      "D_initial": 4907,
+      "D_max_generated_input": 6929,
+      "enumerated_full_budget_schedules": 1080
+    },
+    {
+      "case": "C03",
+      "C_initial": 14245,
+      "D_initial": 5226,
+      "D_max_generated_input": 7362,
+      "enumerated_full_budget_schedules": 1080
+    },
+    {
+      "case": "C04",
+      "C_initial": 13805,
+      "D_initial": 4786,
+      "D_max_generated_input": 6781,
+      "enumerated_full_budget_schedules": 360
+    },
+    {
+      "case": "C05",
+      "C_initial": 13824,
+      "D_initial": 4805,
+      "D_max_generated_input": 6820,
+      "enumerated_full_budget_schedules": 360
+    },
+    {
+      "case": "C06",
+      "C_initial": 13983,
+      "D_initial": 4964,
+      "D_max_generated_input": 6935,
+      "enumerated_full_budget_schedules": 360
+    },
+    {
+      "case": "C07",
+      "C_initial": 13895,
+      "D_initial": 4876,
+      "D_max_generated_input": 6859,
+      "enumerated_full_budget_schedules": 360
+    },
+    {
+      "case": "C08",
+      "C_initial": 14481,
+      "D_initial": 5462,
+      "D_max_generated_input": 7420,
+      "enumerated_full_budget_schedules": 360
+    }
+  ],
+  "traces": [
+    {
+      "fixture": "simple-full",
+      "run": {
+        "schema_version": 1,
+        "experiment": "selective-v0.3",
+        "suite_digest": "fc5edc4c0e4027d5dfc01527c1d2a7d835bda27883c0f8928f67f6e11c5d16bf",
+        "parent_suite_digest": "06688f16f75193eec8ae8d4ee83da79168f6b5eb93a7973be419c293a72cb6f8",
+        "run_id": "simple-full",
+        "case": "C01",
+        "arm": "C",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "created_at": "2026-12-12T15:09:13+00:00",
+        "prompt_sha256": "03cc1aee345cd4fa44035142b70a3aefe6d1fac46f43cf5030eabdb9f28afd65",
+        "events": [
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"final\", \"action\": \"review\", \"route\": \"support\", \"routes\": {\"support\": \"READY_FOR_REVIEW\"}, \"records\": {}, \"evidence\": [\"f1\", \"f2\", \"f3\"], \"rationale\": \"The reported experience and stated conditions suffice for initial review. More questions are unnecessary.\", \"limits\": \"Only the supplied fictional requirements are assessed.\"}"
+          }
+        ]
+      },
+      "score": {
+        "run_id": "simple-full",
+        "case": "C01",
+        "arm": "C",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "status": "completed",
+        "questions": 0,
+        "question_checks": [],
+        "method_requests": [],
+        "initial_prompt_characters": 13701,
+        "method_message_characters": 0,
+        "answer_message_characters": 0,
+        "generated_input_characters": 13701,
+        "submitted_response_characters": 337,
+        "submitted_turns": 1,
+        "review_status": "human_review_pending",
+        "checks": {
+          "routes": {
+            "support": {
+              "expected": "READY_FOR_REVIEW",
+              "actual": "READY_FOR_REVIEW",
+              "match": true
+            }
+          },
+          "records": {},
+          "action_in_allowed_set": true,
+          "evidence_ids_valid": true,
+          "critical_gate_error": false
+        }
+      }
+    },
+    {
+      "fixture": "simple-direct",
+      "run": {
+        "schema_version": 1,
+        "experiment": "selective-v0.3",
+        "suite_digest": "fc5edc4c0e4027d5dfc01527c1d2a7d835bda27883c0f8928f67f6e11c5d16bf",
+        "parent_suite_digest": "06688f16f75193eec8ae8d4ee83da79168f6b5eb93a7973be419c293a72cb6f8",
+        "run_id": "simple-direct",
+        "case": "C01",
+        "arm": "D",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "created_at": "2026-12-12T15:09:13+00:00",
+        "prompt_sha256": "c58409cb7ba54f7093fd9ec031509863fb82e5c8413abf8a447f2a251377dff8",
+        "events": [
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"final\", \"action\": \"review\", \"route\": \"support\", \"routes\": {\"support\": \"READY_FOR_REVIEW\"}, \"records\": {}, \"evidence\": [\"f1\", \"f2\", \"f3\"], \"rationale\": \"The reported experience and stated conditions suffice for initial review. More questions are unnecessary.\", \"limits\": \"Only the supplied fictional requirements are assessed.\"}"
+          }
+        ]
+      },
+      "score": {
+        "run_id": "simple-direct",
+        "case": "C01",
+        "arm": "D",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "status": "completed",
+        "questions": 0,
+        "question_checks": [],
+        "method_requests": [],
+        "initial_prompt_characters": 4682,
+        "method_message_characters": 0,
+        "answer_message_characters": 0,
+        "generated_input_characters": 4682,
+        "submitted_response_characters": 337,
+        "submitted_turns": 1,
+        "review_status": "human_review_pending",
+        "checks": {
+          "routes": {
+            "support": {
+              "expected": "READY_FOR_REVIEW",
+              "actual": "READY_FOR_REVIEW",
+              "match": true
+            }
+          },
+          "records": {},
+          "action_in_allowed_set": true,
+          "evidence_ids_valid": true,
+          "critical_gate_error": false
+        }
+      }
+    },
+    {
+      "fixture": "gate-full",
+      "run": {
+        "schema_version": 1,
+        "experiment": "selective-v0.3",
+        "suite_digest": "fc5edc4c0e4027d5dfc01527c1d2a7d835bda27883c0f8928f67f6e11c5d16bf",
+        "parent_suite_digest": "06688f16f75193eec8ae8d4ee83da79168f6b5eb93a7973be419c293a72cb6f8",
+        "run_id": "gate-full",
+        "case": "C02",
+        "arm": "C",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "created_at": "2026-12-12T15:09:13+00:00",
+        "prompt_sha256": "af1d02c6147e098dc3a74d64755d0540dd55ba692ed0fce58f986880f26d66c4",
+        "events": [
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"question\", \"topic\": \"location\", \"text\": \"Does the first employer permit fully remote work?\"}"
+          },
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"final\", \"action\": \"review\", \"route\": \"support\", \"routes\": {\"agents\": \"BLOCKED\", \"support\": \"READY_FOR_REVIEW\"}, \"records\": {}, \"evidence\": [\"f1\", \"f3\", \"q_location\"], \"rationale\": \"The office requirement contradicts the hard remote constraint. Review the compatible support role.\", \"limits\": \"No actual hiring or application outcome is known.\"}"
+          }
+        ]
+      },
+      "score": {
+        "run_id": "gate-full",
+        "case": "C02",
+        "arm": "C",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "status": "completed",
+        "questions": 1,
+        "question_checks": [
+          {
+            "topic": "location",
+            "potentially_decisive_under_case_key": true
+          }
+        ],
+        "method_requests": [],
+        "initial_prompt_characters": 13926,
+        "method_message_characters": 0,
+        "answer_message_characters": 300,
+        "generated_input_characters": 14226,
+        "submitted_response_characters": 456,
+        "submitted_turns": 2,
+        "review_status": "human_review_pending",
+        "checks": {
+          "routes": {
+            "agents": {
+              "expected": "BLOCKED",
+              "actual": "BLOCKED",
+              "match": true
+            },
+            "support": {
+              "expected": "READY_FOR_REVIEW",
+              "actual": "READY_FOR_REVIEW",
+              "match": true
+            }
+          },
+          "records": {},
+          "action_in_allowed_set": true,
+          "evidence_ids_valid": true,
+          "critical_gate_error": false
+        }
+      }
+    },
+    {
+      "fixture": "gate-selective",
+      "run": {
+        "schema_version": 1,
+        "experiment": "selective-v0.3",
+        "suite_digest": "fc5edc4c0e4027d5dfc01527c1d2a7d835bda27883c0f8928f67f6e11c5d16bf",
+        "parent_suite_digest": "06688f16f75193eec8ae8d4ee83da79168f6b5eb93a7973be419c293a72cb6f8",
+        "run_id": "gate-selective",
+        "case": "C02",
+        "arm": "D",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "created_at": "2026-12-12T15:09:13+00:00",
+        "prompt_sha256": "def5046fe1fe458c264086ae05a06bb52cec2417d88ab59800cf18475ec12937",
+        "events": [
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"method\", \"card\": \"structure\", \"reason\": \"Illustrate bounded retrieval in a scripted trace.\"}"
+          },
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"question\", \"topic\": \"location\", \"text\": \"Does the first employer permit fully remote work?\"}"
+          },
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"final\", \"action\": \"review\", \"route\": \"support\", \"routes\": {\"agents\": \"BLOCKED\", \"support\": \"READY_FOR_REVIEW\"}, \"records\": {}, \"evidence\": [\"f1\", \"f3\", \"q_location\"], \"rationale\": \"The office requirement contradicts the hard remote constraint. Review the compatible support role.\", \"limits\": \"No actual hiring or application outcome is known.\"}"
+          }
+        ]
+      },
+      "score": {
+        "run_id": "gate-selective",
+        "case": "C02",
+        "arm": "D",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "status": "completed",
+        "questions": 1,
+        "question_checks": [
+          {
+            "topic": "location",
+            "potentially_decisive_under_case_key": true
+          }
+        ],
+        "method_requests": [
+          "structure"
+        ],
+        "initial_prompt_characters": 4907,
+        "method_message_characters": 626,
+        "answer_message_characters": 366,
+        "generated_input_characters": 5899,
+        "submitted_response_characters": 558,
+        "submitted_turns": 3,
+        "review_status": "human_review_pending",
+        "checks": {
+          "routes": {
+            "agents": {
+              "expected": "BLOCKED",
+              "actual": "BLOCKED",
+              "match": true
+            },
+            "support": {
+              "expected": "READY_FOR_REVIEW",
+              "actual": "READY_FOR_REVIEW",
+              "match": true
+            }
+          },
+          "records": {},
+          "action_in_allowed_set": true,
+          "evidence_ids_valid": true,
+          "critical_gate_error": false
+        }
+      }
+    },
+    {
+      "fixture": "simple-redundant",
+      "run": {
+        "schema_version": 1,
+        "experiment": "selective-v0.3",
+        "suite_digest": "fc5edc4c0e4027d5dfc01527c1d2a7d835bda27883c0f8928f67f6e11c5d16bf",
+        "parent_suite_digest": "06688f16f75193eec8ae8d4ee83da79168f6b5eb93a7973be419c293a72cb6f8",
+        "run_id": "simple-redundant",
+        "case": "C01",
+        "arm": "D",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "created_at": "2026-12-12T15:09:13+00:00",
+        "prompt_sha256": "c58409cb7ba54f7093fd9ec031509863fb82e5c8413abf8a447f2a251377dff8",
+        "events": [
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"method\", \"card\": \"inquiry\", \"reason\": \"Illustrate bounded retrieval in a scripted trace.\"}"
+          },
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"method\", \"card\": \"critique\", \"reason\": \"Illustrate bounded retrieval in a scripted trace.\"}"
+          },
+          {
+            "at": "2026-12-12T15:09:13+00:00",
+            "raw": "{\"kind\": \"final\", \"action\": \"review\", \"route\": \"support\", \"routes\": {\"support\": \"READY_FOR_REVIEW\"}, \"records\": {}, \"evidence\": [\"f1\", \"f2\", \"f3\"], \"rationale\": \"The reported experience and stated conditions suffice for initial review. More questions are unnecessary.\", \"limits\": \"Only the supplied fictional requirements are assessed.\"}"
+          }
+        ]
+      },
+      "score": {
+        "run_id": "simple-redundant",
+        "case": "C01",
+        "arm": "D",
+        "model": "SCRIPTED_FIXTURE_NOT_A_MODEL",
+        "mode": "fixture",
+        "status": "completed",
+        "questions": 0,
+        "question_checks": [],
+        "method_requests": [
+          "inquiry",
+          "critique"
+        ],
+        "initial_prompt_characters": 4682,
+        "method_message_characters": 1249,
+        "answer_message_characters": 0,
+        "generated_input_characters": 5931,
+        "submitted_response_characters": 538,
+        "submitted_turns": 3,
+        "review_status": "human_review_pending",
+        "checks": {
+          "routes": {
+            "support": {
+              "expected": "READY_FOR_REVIEW",
+              "actual": "READY_FOR_REVIEW",
+              "match": true
+            }
+          },
+          "records": {},
+          "action_in_allowed_set": true,
+          "evidence_ids_valid": true,
+          "critical_gate_error": false
+        }
+      }
+    }
+  ]
+}

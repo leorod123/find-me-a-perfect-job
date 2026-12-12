@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "fictional": true,
+  "purpose": {"goal": "Explore automation-oriented work without relocation", "horizon": "One month"},
+  "sources": [
+    {"id": "experience", "kind": "self_report", "description": "Fictional technician reports SQL reports and a Python alert script.", "as_of": "2026-01-02"},
+    {"id": "preference", "kind": "self_report", "description": "Fictional person requires fully remote work.", "as_of": "2026-01-02"},
+    {"id": "support_listing", "kind": "external_observation", "description": "Invented listing says fully remote support work is permitted.", "as_of": "2026-01-02"},
+    {"id": "field_listing", "kind": "external_observation", "description": "Invented listing requires daily on-site work.", "as_of": "2026-01-02"}
+  ],
+  "capabilities": [
+    {"id": "data", "claim": "Collected data and produced reports and alerts", "status": "reported", "evidence": ["experience"], "limit": "Current proficiency and independent implementation not assessed"},
+    {"id": "integration", "claim": "Possible transfer to API integration", "status": "hypothesis", "evidence": ["experience"], "limit": "Production authentication and webhook experience not established"}
+  ],
+  "conditions": [
+    {"id": "remote", "claim": "AI integration role permits fully remote work", "status": "unknown", "evidence": [], "question": "Does the employer permit fully remote work?"},
+    {"id": "api", "claim": "Production API capability satisfies the role's requirements", "status": "unknown", "evidence": [], "question": "Which production integration experience is necessary, and can the person demonstrate it?"},
+    {"id": "equivalent", "claim": "Employer accepts another evidence-backed technical route", "status": "unknown", "evidence": [], "question": "Is an alternative technical background acceptable?"},
+    {"id": "support_remote", "claim": "Support route fits the stated remote constraint", "status": "met", "evidence": ["support_listing", "preference"]},
+    {"id": "field_remote", "claim": "Field route fits the stated remote constraint", "status": "unmet", "evidence": ["field_listing", "preference"]}
+  ],
+  "routes": [
+    {"id": "ai", "title": "AI integration", "requires": [["remote"], ["api", "equivalent"]], "capabilities": ["data", "integration"], "limit": "Illustrative prerequisites, not verified eligibility"},
+    {"id": "support", "title": "Technical support", "requires": [["support_remote"]], "capabilities": ["data"], "limit": "Only stated location condition is satisfied; check all actual requirements"},
+    {"id": "field", "title": "On-site field operations", "requires": [["field_remote"]], "capabilities": ["data"], "limit": "Conflicts with remote-only preference in this fictional world"}
+  ],
+  "records": [
+    {"id": "scenario1", "type": "scenario", "created_at": "2026-01-02", "statement": "If remote is confirmed, the AI path still depends on API skill or accepted alternative."},
+    {"id": "policy1", "type": "policy", "created_at": "2026-01-02", "statement": "If remote is explicitly denied, stop reviewing the AI route under the current preference."},
+    {"id": "forecast1", "type": "forecast", "created_at": "2026-01-02", "statement": "Illustrative prediction: the fictional employer publishes an explicit remote policy by Jan 09.", "target": "Fictional employer job page", "observable": "Dated official text clarifying the remote arrangement", "deadline": "2026-01-09", "confirm_if": "Official page explicitly specifies the permitted arrangement by the deadline", "refute_if": "Complete dated observation of the page through the deadline shows no explicit arrangement", "outcome": {"status": "pending"}}
+  ],
+  "next_action": {"kind": "verify", "route": "ai", "reason": "Remote status and accepted experience would change the route decision"}
+}

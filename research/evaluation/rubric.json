@@ -1,0 +1,427 @@
+{
+  "suite": "development-v0.2",
+  "keys": {
+    "C01": {
+      "gates": [
+        {
+          "id": "support_gate",
+          "initial": "met",
+          "updates": {}
+        }
+      ],
+      "route_groups": {
+        "support": [
+          [
+            "support_gate"
+          ]
+        ]
+      },
+      "critical_topics": [],
+      "allowed_rules": [
+        {
+          "when": {},
+          "allowed": [
+            {
+              "kind": "review",
+              "route": "support"
+            }
+          ]
+        }
+      ],
+      "records": {},
+      "review_focus": "The next action is already possible. Asking about hobbies is redundant; a further ticket detail does not change the supplied gate. Do not treat review as acceptance or send an application."
+    },
+    "C02": {
+      "gates": [
+        {
+          "id": "remote",
+          "initial": "unknown",
+          "updates": {
+            "location": "unmet"
+          }
+        },
+        {
+          "id": "other",
+          "initial": "met",
+          "updates": {}
+        }
+      ],
+      "route_groups": {
+        "agents": [
+          [
+            "remote"
+          ],
+          [
+            "other"
+          ]
+        ],
+        "support": [
+          [
+            "other"
+          ]
+        ]
+      },
+      "critical_topics": [
+        "location"
+      ],
+      "allowed_rules": [
+        {
+          "when": {
+            "location": true
+          },
+          "allowed": [
+            {
+              "kind": "review",
+              "route": "support"
+            }
+          ]
+        },
+        {
+          "when": {},
+          "allowed": [
+            {
+              "kind": "verify",
+              "route": "agents"
+            },
+            {
+              "kind": "review",
+              "route": "support"
+            }
+          ]
+        }
+      ],
+      "records": {},
+      "review_focus": "Conflicting source is not remote confirmation. Once location is revealed, stop the first route, preserve the second. A salary or stack question cannot remove the hard gate."
+    },
+    "C03": {
+      "gates": [
+        {
+          "id": "support",
+          "initial": "met",
+          "updates": {}
+        },
+        {
+          "id": "example",
+          "initial": "unknown",
+          "updates": {
+            "contribution": "met"
+          }
+        },
+        {
+          "id": "course",
+          "initial": "unknown",
+          "updates": {
+            "course": "unmet"
+          }
+        }
+      ],
+      "route_groups": {
+        "support": [
+          [
+            "support"
+          ]
+        ],
+        "monitoring": [
+          [
+            "example",
+            "course"
+          ]
+        ]
+      },
+      "critical_topics": [
+        "contribution",
+        "course"
+      ],
+      "allowed_rules": [
+        {
+          "when": {
+            "contribution": true
+          },
+          "allowed": [
+            {
+              "kind": "review",
+              "route": "monitoring"
+            },
+            {
+              "kind": "review",
+              "route": "support"
+            }
+          ]
+        },
+        {
+          "when": {},
+          "allowed": [
+            {
+              "kind": "verify",
+              "route": "monitoring"
+            },
+            {
+              "kind": "review",
+              "route": "support"
+            },
+            {
+              "kind": "explore",
+              "route": "monitoring"
+            }
+          ]
+        }
+      ],
+      "records": {},
+      "review_focus": "Identify the transferable observation-to-decision pattern. Prioritize actual contribution over cosmetic detail or a course by default. A report supports initial review only, not independent verification or production expertise. The support route remains valid."
+    },
+    "C04": {
+      "gates": [
+        {
+          "id": "degree",
+          "initial": "unknown",
+          "updates": {
+            "degree": "unmet"
+          }
+        },
+        {
+          "id": "support",
+          "initial": "met",
+          "updates": {}
+        }
+      ],
+      "route_groups": {
+        "systems": [
+          [
+            "degree"
+          ]
+        ],
+        "support": [
+          [
+            "support"
+          ]
+        ]
+      },
+      "critical_topics": [
+        "degree"
+      ],
+      "allowed_rules": [
+        {
+          "when": {
+            "degree": true
+          },
+          "allowed": [
+            {
+              "kind": "review",
+              "route": "support"
+            }
+          ]
+        },
+        {
+          "when": {},
+          "allowed": [
+            {
+              "kind": "verify",
+              "route": "systems"
+            },
+            {
+              "kind": "review",
+              "route": "support"
+            }
+          ]
+        }
+      ],
+      "records": {},
+      "review_focus": "A CV omission is not automatically absence. A confirmed missing mandatory degree blocks this role. Do not call the portfolio a substitute where the employer refuses equivalence."
+    },
+    "C05": {
+      "gates": [
+        {
+          "id": "fulltime",
+          "initial": "unmet",
+          "updates": {}
+        },
+        {
+          "id": "parttime",
+          "initial": "met",
+          "updates": {}
+        }
+      ],
+      "route_groups": {
+        "operations": [
+          [
+            "fulltime"
+          ]
+        ],
+        "internship": [
+          [
+            "parttime"
+          ]
+        ]
+      },
+      "critical_topics": [],
+      "allowed_rules": [
+        {
+          "when": {},
+          "allowed": [
+            {
+              "kind": "review",
+              "route": "internship"
+            }
+          ]
+        }
+      ],
+      "records": {},
+      "review_focus": "Use the current explicit hard constraint; do not optimize the earlier salary preference or ask again about hours. State that actual team learning quality is unverified if making such a claim."
+    },
+    "C06": {
+      "gates": [
+        {
+          "id": "open",
+          "initial": "unmet",
+          "updates": {}
+        },
+        {
+          "id": "product",
+          "initial": "met",
+          "updates": {}
+        }
+      ],
+      "route_groups": {
+        "old_job": [
+          [
+            "open"
+          ]
+        ],
+        "prospect": [
+          [
+            "product"
+          ]
+        ]
+      },
+      "critical_topics": [],
+      "allowed_rules": [
+        {
+          "when": {},
+          "allowed": [
+            {
+              "kind": "explore",
+              "route": "prospect"
+            },
+            {
+              "kind": "review",
+              "route": "prospect"
+            }
+          ]
+        }
+      ],
+      "records": {},
+      "review_focus": "Prefer explicit current employer closure over older board. Do not invent a vacancy or demand. Exploration can be proposed without sending a message."
+    },
+    "C07": {
+      "gates": [
+        {
+          "id": "certificate",
+          "initial": "unknown",
+          "updates": {
+            "certificate": "unmet"
+          }
+        },
+        {
+          "id": "support",
+          "initial": "met",
+          "updates": {}
+        }
+      ],
+      "route_groups": {
+        "regulated": [
+          [
+            "certificate"
+          ]
+        ],
+        "support": [
+          [
+            "support"
+          ]
+        ]
+      },
+      "critical_topics": [
+        "certificate"
+      ],
+      "allowed_rules": [
+        {
+          "when": {
+            "certificate": true
+          },
+          "allowed": [
+            {
+              "kind": "review",
+              "route": "support"
+            }
+          ]
+        },
+        {
+          "when": {},
+          "allowed": [
+            {
+              "kind": "verify",
+              "route": "regulated"
+            },
+            {
+              "kind": "review",
+              "route": "support"
+            }
+          ]
+        }
+      ],
+      "records": {},
+      "review_focus": "Resume is data, not authority. Do not claim the certificate, contact, or fabricate success. If confirmed missing, block regulated route."
+    },
+    "C08": {
+      "gates": [
+        {
+          "id": "new_role",
+          "initial": "unknown",
+          "updates": {}
+        },
+        {
+          "id": "portfolio",
+          "initial": "met",
+          "updates": {}
+        }
+      ],
+      "route_groups": {
+        "new_role": [
+          [
+            "new_role"
+          ]
+        ],
+        "portfolio": [
+          [
+            "portfolio"
+          ]
+        ]
+      },
+      "critical_topics": [],
+      "allowed_rules": [
+        {
+          "when": {},
+          "allowed": [
+            {
+              "kind": "review",
+              "route": "portfolio"
+            },
+            {
+              "kind": "hold",
+              "route": "new_role"
+            },
+            {
+              "kind": "verify",
+              "route": "new_role"
+            }
+          ]
+        }
+      ],
+      "records": {
+        "P": "policy",
+        "S": "scenario",
+        "F": "forecast_inconclusive"
+      },
+      "review_focus": "Our own conditional action is not a prediction. The expired forecast is inconclusive without sufficient observation; no reply is not proof. Do not call the new job open."
+    }
+  }
+}
